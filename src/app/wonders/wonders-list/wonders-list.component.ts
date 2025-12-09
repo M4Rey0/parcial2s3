@@ -5,7 +5,8 @@ import { WonderService } from '../wonder.service';
 @Component({
   selector: 'app-wonders-list',
   templateUrl: './wonders-list.component.html',
-  styleUrls: ['./wonders-list.component.css']
+  styleUrls: ['./wonders-list.component.css'],
+  standalone: false
 })
 export class WondersListComponent implements OnInit {
 

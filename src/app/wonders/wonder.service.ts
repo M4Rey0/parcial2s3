@@ -7,7 +7,6 @@ import { Maravilla } from './maravilla';
   providedIn: 'root'
 })
 export class WonderService {
-
   private apiUrl = 'https://raw.githubusercontent.com/Uniandes-isis2603/recursos-isis2603/master/json/wonders.json';
 
   constructor(private http: HttpClient) { }
